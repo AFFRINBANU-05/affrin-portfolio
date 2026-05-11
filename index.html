@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S. Affrin Banu | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- PARTICLES -->
+    <canvas id="particles"></canvas>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <span class="logo-bracket">&lt;</span>AFFRIN<span class="logo-bracket">/&gt;</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero" data-text="Home">Home</a></li>
+            <li><a href="#skills" data-text="Skills">Skills</a></li>
+            <li><a href="#projects" data-text="Projects">Projects</a></li>
+            <li><a href="#experience" data-text="Experience">Experience</a></li>
+            <li><a href="#contact" data-text="Contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-text">AFFRIN</div>
+        <div class="hero-content">
+            <div class="hero-left reveal">
+                
+                <h1 class="hero-name">
+                    <span class="name-line">S. AFFRIN </span>
+                    <span class="name-line accent">BANU</span>
+                </h1>
+                <div class="hero-role">
+                    <span class="role-prefix">// </span>
+                    <span class="typing-text" id="typingText"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+                <p class="hero-summary">
+                    Electronics & Communication Engineering graduate with a relentless drive to build intelligent systems. 
+                    Bridges hardware intuition with software craftsmanship — from IoT pipelines to REST APIs — 
+                    bringing creative leadership and meticulous problem-solving to every challenge.
+                </p>
+                <div class="hero-contacts">
+                    <a href="mailto:affrinbanu@psiog.com" class="contact-chip">
+                        <i class="fas fa-envelope"></i> affrinbanu@psiog.com
+                    </a>
+                    <a href="tel:8778518596" class="contact-chip">
+                        <i class="fas fa-phone"></i> 8778518596
+                    </a>
+                    <span class="contact-chip">
+                        <i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu
+                    </span>
+                </div>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Let's Connect</a>
+                </div>
+                
+            </div>
+            <div class="hero-right reveal">
+                <div class="avatar-wrapper">
+                    <div class="avatar-orbit orbit1"></div>
+                    <div class="avatar-orbit orbit2"></div>
+                    <div class="avatar-orbit orbit3"></div>
+                    <div class="avatar-core">
+                        <img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png" alt="Affrin Banu">
+                    </div>
+                    <div class="orbit-badge badge1"><i class="fab fa-java"></i></div>
+                    <div class="orbit-badge badge2"><i class="fas fa-microchip"></i></div>
+                    <div class="orbit-badge badge3"><i class="fas fa-code"></i></div>
+                    <div class="orbit-badge badge4"><i class="fas fa-database"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-strip">
+        <div class="stat-item">
+            <span class="stat-number counter" data-target="3">0</span>
+            <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-number counter" data-target="4">0</span>
+            <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-number counter" data-target="3">0</span>
+            <span class="stat-label">Internships</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-number counter" data-target="3">0</span>
+            <span class="stat-label">Languages</span>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+        <div class="section-label">02 / SKILLS</div>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-wrapper reveal">
+            <div class="skill-group">
+                <h4 class="skill-group-title"><i class="fas fa-terminal"></i> Technical</h4>
+                <div class="skill-pills">
+                    <div class="skill-pill" style="--i:0"><span>Java</span></div>
+                    <div class="skill-pill" style="--i:1"><span>SQL</span></div>
+                    <div class="skill-pill" style="--i:2"><span>C++</span></div>
+                    <div class="skill-pill" style="--i:3"><span>C#</span></div>
+                    <div class="skill-pill" style="--i:4"><span>HTML</span></div>
+                    <div class="skill-pill" style="--i:5"><span>CSS</span></div>
+                    <div class="skill-pill" style="--i:6"><span>JavaScript</span></div>
+                    <div class="skill-pill" style="--i:7"><span>REST API</span></div>
+                    
+                </div>
+            </div>
+            <div class="skill-group">
+                <h4 class="skill-group-title"><i class="fas fa-brain"></i> Soft Skills</h4>
+                <div class="skill-pills">
+                    <div class="skill-pill soft" style="--i:0"><span>Leadership</span></div>
+                    <div class="skill-pill soft" style="--i:1"><span>Communication</span></div>
+                    <div class="skill-pill soft" style="--i:2"><span>Teamwork</span></div>
+                    <div class="skill-pill soft" style="--i:3"><span>Problem Solving</span></div>
+                    <div class="skill-pill soft" style="--i:4"><span>Adaptability</span></div>
+                    <div class="skill-pill soft" style="--i:5"><span>Critical Thinking</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+        <div class="section-label">03 / EDUCATION</div>
+        <h2 class="section-title">Academic Journey</h2>
+        <div class="timeline reveal">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-year">2021 - 2025</div>
+                    <h3>B.E – Electronics & Communication Engineering</h3>
+                    <p>Sri Krishna College of Engineering and Technology</p>
+                    <span class="timeline-tag">Graduated 2025</span>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-year">Passed Out 2021</div>
+                    <h3>Higher Secondary Education (XII)</h3>
+                    <p>Sri Sakthi Vinayaka Matric Hr. Sec. School</p>
+                    <span class="timeline-tag">HSC</span>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-year">Passed Out 2019</div>
+                    <h3>Secondary Education (X)</h3>
+                    <p>Sri Sakthi Vinayaka Matric Hr. Sec. School</p>
+                    <span class="timeline-tag">SSLC</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+        <div class="section-label">04 / PROJECTS</div>
+        <h2 class="section-title">Things I've Built</h2>
+        <div class="project-grid reveal">
+            <div class="project-card featured">
+                <div class="project-num">01</div>
+                <div class="project-top">
+                    <div class="project-icon"><i class="fas fa-leaf"></i></div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <h3>IoT Based Crop Protection System</h3>
+                <p>Designed an intelligent agricultural system with an automatic roof-covering mechanism that responds to environmental triggers — integrating sensors, actuators, and IoT cloud platforms to safeguard crops in real time.</p>
+                <div class="project-tags">
+                    <span>IoT</span><span>Embedded C</span><span>Sensors</span><span>Automation</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-num">02</div>
+                <div class="project-top">
+                    <div class="project-icon"><i class="fas fa-bolt"></i></div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <h3>Spark From Piezo</h3>
+                <p>Engineered a power generation proof-of-concept using piezoelectric transducers to harvest mechanical pressure and convert it into usable electrical energy — exploring sustainable micro-power solutions.Parking slots availability can be also seen using the sensors and those electrical energy will be used for  smaller purposes</p>
+                <div class="project-tags">
+                    <span>Piezoelectric</span><span>Energy Harvesting</span><span>Circuit Design</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-num">03</div>
+                <div class="project-top">
+                    <div class="project-icon"><i class="fas fa-boxes"></i></div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <h3>Inventory Management – REST API</h3>
+                <p>Developed a full-stack inventory management system using REST API architecture — enabling seamless CRUD operations, stock monitoring, and reporting for efficient resource management.</p>
+                <div class="project-tags">
+                    <span>REST API</span><span>Java</span><span>SQL</span><span>Backend</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERNSHIPS & EXPERIENCE -->
+    <section class="section" id="experience">
+        <div class="section-label">05 / EXPERIENCE</div>
+        <h2 class="section-title">Internships</h2>
+        <div class="exp-grid reveal">
+            <div class="exp-card">
+                <div class="exp-icon"><i class="fas fa-broadcast-tower"></i></div>
+                <div class="exp-info">
+                    <h3>BSNL - Madurai</h3>
+                    <span class="exp-type">Internship</span>
+                    <p>Gained hands-on exposure to large-scale telecommunication systems, networking infrastructure, and signal processing workflows at one of India's leading state telecom operators.</p>
+                </div>
+            </div>
+            <div class="exp-card">
+                <div class="exp-icon"><i class="fas fa-flask"></i></div>
+                <div class="exp-info">
+                    <h3>Natrinai Ventures Pvt. Limited</h3>
+                    <span class="exp-type">Technical Internship</span>
+                    <p>Collaborated on technical and industrial innovation projects, contributing to solution design, prototype development, and cross-functional team problem-solving.</p>
+                </div>
+            </div>
+            <div class="exp-card">
+                <div class="exp-icon"><i class="fas fa-industry"></i></div>
+                <div class="exp-info">
+                    <h3>Navaladian Spinners</h3>
+                    <span class="exp-type">Industrial Internship</span>
+                    <p>Explored industrial manufacturing workflows, automation mechanisms, and operational efficiency practices in a textile production environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certifications">
+        <div class="section-label">06 / CERTIFICATIONS</div>
+        <h2 class="section-title">Achievements & Certs</h2>
+        <div class="cert-grid reveal">
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-award"></i></div>
+                <h4>NPTEL Certifications</h4>
+                <p>National Programme on Technology Enhanced Learning — verified technical excellence.</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-comments"></i></div>
+                <h4>Soft Skill Development</h4>
+                <p>Certified proficiency in interpersonal, communication, and professional skills.</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-balance-scale"></i></div>
+                <h4>Ethics in Engineering Practices</h4>
+                <p>Foundations of professional ethics, integrity, and responsibility in engineering.</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-cogs"></i></div>
+                <h4>Technical Engineering</h4>
+                <p>Core engineering concepts, methodologies, and applied technical knowledge certification.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT / PERSONAL -->
+    <section class="section" id="personal">
+        <div class="section-label">07 / PERSONAL</div>
+        <h2 class="section-title">Beyond the Code</h2>
+        <div class="personal-grid reveal">
+            <div class="personal-card">
+                <h4><i class="fas fa-globe"></i> Languages Known</h4>
+                <div class="lang-list">
+                    <div class="lang-item">
+                        <span class="lang-flag">🇮🇳</span>
+                        <div>
+                            <strong>Tamil</strong>
+                            <div class="lang-bar"><div class="lang-fill" style="--w:100%"></div></div>
+                        </div>
+                    </div>
+                    <div class="lang-item">
+                        <span class="lang-flag">🇬🇧</span>
+                        <div>
+                            <strong>English</strong>
+                            <div class="lang-bar"><div class="lang-fill" style="--w:85%"></div></div>
+                        </div>
+                    </div>
+                    <div class="lang-item">
+                        <span class="lang-flag">🇮🇳</span>
+                        <div>
+                            <strong>Hindi</strong>
+                            <div class="lang-bar"><div class="lang-fill" style="--w:50%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="personal-card">
+                <h4><i class="fas fa-heart"></i> Hobbies & Interests</h4>
+                <div class="hobby-grid">
+                    <div class="hobby-item"><i class="fas fa-utensils"></i><span>Cooking</span></div>
+                    <div class="hobby-item"><i class="fas fa-film"></i><span>Watching Movies</span></div>
+                    <div class="hobby-item"><i class="fas fa-laptop-code"></i><span>Learning Tech</span></div>
+                    <div class="hobby-item"><i class="fas fa-paint-brush"></i><span>Creative Design</span></div>
+                </div>
+            </div>
+            <div class="personal-card family-card">
+                <h4><i class="fas fa-home"></i> Family</h4>
+                <div class="family-list">
+                    <div class="family-item">
+                        <span class="family-role">Father</span>
+                        <span class="family-name">A.H Syed Ibrahim</span>
+                    </div>
+                    <div class="family-item">
+                        <span class="family-role">Mother</span>
+                        <span class="family-name">S. Nargees Banu</span>
+                    </div>
+                    <div class="family-item">
+                        <span class="family-role">Younger Sister</span>
+                        <span class="family-name">S. Jaffrin</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <div class="section-label">08 / CONTACT</div>
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="contact-wrapper reveal">
+            <div class="contact-left">
+                <p class="contact-desc">Whether it's a collaboration, opportunity, or just a conversation — I'd love to hear from you.</p>
+                <div class="contact-details">
+                    <a href="mailto:affrinbanu@psiog.com" class="contact-detail-item">
+                        <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                        <span>affrinbanu@psiog.com</span>
+                    </a>
+                    <a href="tel:8778518596" class="contact-detail-item">
+                        <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+                        <span>+91 87785 18596</span>
+                    </a>
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <span>Chennai, Tamil Nadu, India</span>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="contact-right">
+                <div class="contact-card">
+                    
+                    <h3>Ready to build something amazing?</h3>
+                    <p>I bring a unique blend of electronics engineering background and software development skills — perfect for bridging the gap between hardware and software worlds.</p>
+                    <a href="mailto:affrinbanu@psiog.com" class="btn btn-primary full-width">Send a Message <i class="fas fa-paper-plane"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="logo">
+                <span class="logo-bracket">&lt;</span>AFFRIN<span class="logo-bracket">/&gt;</span>
+            </div>
+            <p>© 2026 S. Affrin Banu — Crafted with passion & precision </p>
+            <div class="back-to-top" id="backToTop">
+                <i class="fas fa-arrow-up"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
